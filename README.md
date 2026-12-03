@@ -18,7 +18,7 @@
 
 https://91hubw.com/archives/13384/
 
-联系我们： 商务合作 🤝 https://a7k9x.bvueg3-t1t1.icu?channel=XHWJ001
+联系我们： 商务合作 🤝 https://t.me/xingchen1969
 
 投稿问题反馈 👉 https://t.me/qwe12575
 
